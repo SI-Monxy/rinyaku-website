@@ -41,6 +41,8 @@ const isCurrent = (href: string) => {
     <meta name="generator" content={Astro.generator} />
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
     <link rel="sitemap" href="/sitemap-index.xml" />
+    {/* Google Search Console の所有権確認。消すと確認が外れるので残すこと */}
+    <meta name="google-site-verification" content="AKbqMhCPCZtA8DUcJ64WM1iIi7L8Ftw7MVVq2ZX8ZiU" />
     <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
     <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
