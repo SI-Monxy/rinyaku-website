@@ -1,2 +1,4 @@
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://rinyaku-website.pages.dev/sitemap-index.xml

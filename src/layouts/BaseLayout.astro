@@ -6,11 +6,14 @@ import InstagramIcon from '@/components/InstagramIcon.astro';
 interface Props {
   title?: string;
   description?: string;
+  /** 検索エンジンに載せないページ（404 など） */
+  noindex?: boolean;
 }
 
-const { title, description = site.description } = Astro.props;
+const { title, description = site.description, noindex = false } = Astro.props;
 const pageTitle = title ? `${title} | ${site.nameJa}` : `${site.universityJa} ${site.nameJa}`;
 const pathname = Astro.url.pathname;
+const canonical = new URL(pathname, Astro.site).href;
 
 const nav = [
   { href: '/', label: 'トップページ' },
@@ -36,6 +39,8 @@ const isCurrent = (href: string) => {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
     <meta name="generator" content={Astro.generator} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+    <link rel="sitemap" href="/sitemap-index.xml" />
     <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
     <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
