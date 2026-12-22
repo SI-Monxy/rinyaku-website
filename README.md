@@ -120,4 +120,4 @@ export default defineConfig({
 ## 開発メモ
 
 - `_mirror/` は取得時の生データ置き場です（`.gitignore` 済み）
-- 検証中は `public/robots.txt` で検索エンジンを拒否しています。本番公開前に見直してください
+- 検索エンジンは受け入れています。サイトマップは `/sitemap-index.xml` にビルド時に自動生成されます
