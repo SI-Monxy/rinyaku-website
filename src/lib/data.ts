@@ -15,6 +15,7 @@ export const memberGroups = [
   { key: 'year6', title: '6年生' },
   { key: 'year5', title: '5年生' },
   { key: 'year4', title: '4年生' },
+  { key: 'year3', title: '3年生' },
 ] as const;
 
 const groupKeys = memberGroups.map((g) => g.key) as [string, ...string[]];
