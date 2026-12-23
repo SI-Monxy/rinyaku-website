@@ -52,6 +52,7 @@ content:
                 - { name: year6, label: 6年生 }
                 - { name: year5, label: 5年生 }
                 - { name: year4, label: 4年生 }
+                - { name: year3, label: 3年生 }
           - name: role
             label: 役職
             description: 教員のみ（教授・講師・助教など）
